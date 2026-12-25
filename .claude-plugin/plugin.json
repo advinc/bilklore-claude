@@ -1,0 +1,17 @@
+{
+  "name": "bilklore",
+  "displayName": "BilkLore",
+  "version": "1.0.0",
+  "description": "BilkLore trademark checker. Ask Claude to check a name against the US trademark register, app stores and the web, and get a plain answer: Clear, Close or Taken.",
+  "author": {
+    "name": "BrunchLore",
+    "email": "hello@brunchlore.com",
+    "url": "https://brunchlore.com/bilklore/"
+  },
+  "homepage": "https://brunchlore.com/bilklore/",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["trademark", "name check", "brand names", "naming"],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://brunchlore.com/privacy/#bilklore",
+  "supportUrl": "https://brunchlore.com/bilklore/"
+}
